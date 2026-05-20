@@ -1,0 +1,158 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.navbar {
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+
+  a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 600;
+    font-size: 1.2rem;
+    transition: color 0.2s;
+
+    &:hover {
+      color: #0056b3;
+    }
+  }
+}
+
+.search-box {
+  margin-bottom: 24px;
+
+  input {
+    padding: 12px 16px;
+    width: 100%;
+    max-width: 320px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+
+    &:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+    }
+  }
+}
+
+.item-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    background: #ffffff;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    }
+
+    a {
+      display: block;
+      padding: 16px 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      font-size: 1.05rem;
+      
+      &:hover {
+        color: #007bff;
+      }
+    }
+  }
+}
+
+.pagination {
+  margin-top: 32px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+
+  button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: background-color 0.2s, transform 0.1s;
+
+    &:disabled {
+      background-color: #cccccc;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    &:not(:disabled):hover {
+      background-color: #0056b3;
+    }
+    
+    &:not(:disabled):active {
+      transform: translateY(1px);
+    }
+  }
+
+  span {
+    font-weight: 600;
+    color: #555;
+  }
+}
+
+.item-detail {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+
+  h2 {
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #111;
+    font-size: 2rem;
+  }
+
+  p {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 12px;
+
+    strong {
+      color: #222;
+      display: inline-block;
+      width: 100px;
+    }
+  }
+}
+
+.loading {
+  font-size: 1.2rem;
+  color: #666;
+  text-align: center;
+  padding: 48px;
+  font-weight: 500;
+}
